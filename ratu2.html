@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Profesional Lucu Pink</title>
+    <style>
+        /* Reset dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif; /* Font lucu */
+            background-color: #ffe6f2; /* Pink lembut */
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ff99cc; /* Pink cerah */
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #fff;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff66b2;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            text-align: center;
+            background-color: #ffb3d9;
+            padding: 60px 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            margin-bottom: 20px;
+            object-fit: cover;
+        }
+		<img src="foto ratu porto.jpg" alt="Foto Profil" class="hero">
+
+        .hero h2 {
+            font-size: 2em;
+            color: #fff;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        .about, .skills, .education, .experience, .projects, .contact {
+            background-color: #fff;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills li {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .skills .skill-bar {
+            background-color: #ffe6f2;
+            border-radius: 5px;
+            height: 20px;
+            margin-top: 5px;
+            overflow: hidden;
+        }
+
+        .skills .skill-fill {
+            background-color: #ff99cc;
+            height: 100%;
+            border-radius: 5px;
+            transition: width 0.5s;
+        }
+
+        .education .edu-item, .experience .exp-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #ffe6f2;
+            border-radius: 8px;
+        }
+
+        .education h3, .experience h3 {
+            color: #ff99cc;
+        }
+
+        .projects .project {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #ffe6f2;
+            border-radius: 8px;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact input, .contact textarea {
+            margin-bottom: 10px;
+            padding: 10px;
+            border: 1px solid #ff99cc;
+            border-radius: 5px;
+        }
+
+        .contact button {
+            background-color: #ff99cc;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .contact button:hover {
+            background-color: #ff66b2;
+        }
+
+        footer {
+            background-color: #ff99cc;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer .social-links {
+            margin-top: 10px;
+        }
+
+        footer .social-links a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 0.8em;
+            transition: color 0.3s;
+        }
+
+        footer .social-links a:hover {
+            color: #ff66b2;
+        }
+
+        /* Elemen lucu: Tambahkan emoji atau ikon */
+        .hero::before {
+            content: "🌸";
+            font-size: 3em;
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Portofolio Saya 🌸</h1>
+        <nav>
+            <a href="#about">Tentang</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#education">Pendidikan</a>
+            <a href="#experience">Pengalaman</a>
+            <a href="#projects">Proyek</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="foto ratu porto.jpg" alt="Foto Profil Saya"> <!-- Ganti dengan path foto Anda -->
+        <h2>Ratu Festiza Alya Ichsan</h2>
+        <p>Desainer web yang kreatif dan penuh warna. Mari lihat karya saya! 💖</p>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Tentang Saya</h2>
+        <p>Saya adalah seorang profesional di bidang [bidang Anda, misalnya desain grafis]. Saya suka membuat hal-hal yang lucu dan menarik dengan sentuhan pink yang manis. Dengan pengalaman [tahun] tahun, saya telah mengerjakan berbagai proyek yang membuat klien senang. 🎨</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Keahlian Saya</h2>
+        <ul>
+            <li>Copywriting & Storytelling: <div class="skill-bar"><div class="skill-fill" style="width: 90%;"></div></div></li>
+            <li>Video Editing: <div class="skill-bar"><div class="skill-fill" style="width: 80%;"></div></div></li>
+            <li>Trend Research: <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div></li>
+            <li>Project Management: <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div></li>
+            <li>Event Organizer: <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div></li>
+		    <li>Branding & Personal Branding: <div class="skill-bar"><div class="skill-fill" style="width: 75%;"></div></div></li>
+			<!-- Tambahkan keahlian lainnya sesuai kebutuhan -->
+        </ul>
+    </section>
+
+    <section id="education" class="education">
+        <h2>Academic Background</h2>
+        <div class="edu-item">
+            <p><strong>SMA:</strong> SMA 1 Rejang Lebong-IPA, Graduated 2024</p>
+            <p><strong>Universitas:</strong> IPB University- Teknologi Rekayasa Komputer, 2024 - Sekarang</p>
+			
+    </section>
+
+    <section id="experience" class="experience">
+        <h2>Pengalaman Kerja</h2>
+        <div class="exp-item">
+            <h3>Posisi: [Nama Posisi, e.g., Web Developer]</h3>
+            <p><strong>Perusahaan:</strong> [Nama Perusahaan]</p>
+            <p><strong>Tahun:</strong> [Tahun Mulai - Tahun Akhir]</p>
+            <p>Deskripsi singkat tentang tanggung jawab dan pencapaian. Misalnya: Bertanggung jawab atas desain dan pengembangan situs web yang menarik. 💻</p>
+        </div>
+        <div class="exp-item">
+            <h3>Posisi: [Nama Posisi Lain]</h3>
+            <p><strong>Perusahaan:</strong> [Nama Perusahaan]</p>
+            <p><strong>Tahun:</strong> [Tahun]</p>
+            <p>Deskripsi lainnya. 🎨</p>
+        </div>
+        <!-- Tambahkan lebih banyak pengalaman sesuai kebutuhan -->
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Proyek Saya</h2>
+        <div class="project">
+            <h3>Proyek 1: Website Pink Lucu</h3>
+            <p>Deskripsi singkat tentang proyek ini. Dibuat dengan HTML, CSS, dan banyak cinta! 😊</p>
+        </div>
+        <div class="project">
+            <h3>Proyek 2: Aplikasi Mobile</h3>
+            <p>Proyek ini melibatkan desain UI/UX yang ramah pengguna dan penuh warna.</p>
+        </div>
+        <!-- Tambahkan lebih banyak proyek sesuai kebutuhan -->
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Hubungi Saya</h2>
+        <form action="https://formspree.io/f/xwpylrdy" method="post">
+            <input type="text" name="name" placeholder="Nama Anda" required>
+            <input type="email" name="email" placeholder="Email Anda" required>
+            <textarea name="message" placeholder="Pesan Anda" rows="5" required></textarea>
+            <button type="submit">Kirim Pesan 💌</button>
+        </form>
+    </section>
+
+    <footer>
+        <p> Profil & Kontak Digital</p>
+        <div class="social-links">
+            <a href="https://instagram.com/ratualya_17" target="_blank">📸 ratualya_17</a>
+            <a href="mailto:ratualya060@gmail.com">✉️ ratualya060@gmail.com</a>
+            <a href="https://tiktok.com/@[username_tiktok_anda]" target="_blank">🎵 TikTok</a>
+        </div>
+    </footer>
+</body>
+</html>
